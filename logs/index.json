@@ -10279,11 +10279,11 @@
       "watchlist": "Tomorrow watchlist: Rates, Software_Cloud, MegaCap_AI, Sector_Comm, Drones_Autonomy + v2_top1=Rates",
       "hedge_note": "Hedge note: normal correlation stability.",
       "regime": "theme_migration",
-      "vfr_pct": 0.07436708860759493,
+      "vfr_pct": 0.0759493670886076,
       "theta_pct": 0.0759493670886076,
       "s1_pct": 0.8909952606635071,
       "score_pct": 0.8973143759873617,
-      "bundle_root_sha256": "a3f4efbb5a10719dff82022af7435bd97e397e70f9d2b3690df23a5ebaed5fcf",
+      "bundle_root_sha256": "420c24b6b717d7565704e4d494571d7dde774eae3fb88bc770fb692dba89aa3c",
       "tags": [
         "daily",
         "full",
