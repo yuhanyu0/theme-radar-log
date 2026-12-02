@@ -10289,6 +10289,44 @@
         "full",
         "theme_migration"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "leader1": "Nuclear_Uranium",
+      "leader1_share": 0.0794739976612799,
+      "leader2": "Semis",
+      "leader2_share": 0.0700570170697369,
+      "leader3": "Space",
+      "leader3_share": 0.05572140470842,
+      "ch2_1": "Rates",
+      "ch2_1_share": 0.094295140071418,
+      "ch2_2": "Metals",
+      "ch2_2_share": 0.0667430393391074,
+      "ch2_3": "Grid_Power",
+      "ch2_3_share": 0.058085235546897,
+      "ch3_1": "Rates",
+      "ch3_1_share": 0.1163854800117947,
+      "ch3_2": "MegaCap_AI",
+      "ch3_2_share": 0.0853957318937675,
+      "ch3_3": "Nuclear_Uranium",
+      "ch3_3_share": 0.0711676034077204,
+      "s1": 0.5337125650689943,
+      "theta_v1": 0.023956071667208,
+      "v_fr": 176.9150102623196,
+      "single_axis_score": 0.75,
+      "watchlist": "Tomorrow watchlist: Rates, Software_Cloud, MegaCap_AI, Sector_Comm, Metals + v2_top1=Rates",
+      "hedge_note": "Hedge note: normal correlation stability.",
+      "regime": "theme_migration",
+      "vfr_pct": 0.35590551181102364,
+      "theta_pct": 0.5637795275590551,
+      "s1_pct": 0.8930817610062893,
+      "score_pct": 0.9009433962264151,
+      "bundle_root_sha256": "b0f507b6cd451c5d5242bd050f36e1af3107b0de55a1129d64470bdbf7141afe",
+      "tags": [
+        "daily",
+        "full",
+        "theme_migration"
+      ]
     }
   ]
 }
