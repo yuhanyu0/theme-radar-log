@@ -10431,11 +10431,11 @@
       "watchlist": "Tomorrow watchlist: Rates, Metals, Sector_Comm, Defense, Software_Cloud + v2_top1=Rates",
       "hedge_note": "Hedge note: normal correlation stability.",
       "regime": "theme_migration",
-      "vfr_pct": 0.162754303599374,
+      "vfr_pct": 0.1784037558685446,
       "theta_pct": 0.24726134585289514,
       "s1_pct": 0.8828125,
       "score_pct": 0.8984375,
-      "bundle_root_sha256": "b78aff73a628814483fc531c083fb6c7b3739374d60823a2405bdc559446e9f6",
+      "bundle_root_sha256": "b37a8ebe0175ed813e31444267d9bf24e5996b1a9ccc77e9f4d7ca252fb95932",
       "tags": [
         "daily",
         "full",
