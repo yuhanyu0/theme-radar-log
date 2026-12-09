@@ -10469,11 +10469,11 @@
       "watchlist": "Tomorrow watchlist: Rates, USD, Drones_Autonomy, Software_Cloud, Defense + v2_top1=Rates",
       "hedge_note": "Hedge note: normal correlation stability.",
       "regime": "theme_migration",
-      "vfr_pct": 0.3333333333333333,
+      "vfr_pct": 0.3348909657320872,
       "theta_pct": 0.411214953271028,
       "s1_pct": 0.8818040435458787,
       "score_pct": 0.9004665629860031,
-      "bundle_root_sha256": "f8304562a273a9378925b8bc4f3c468a717b7b9e67fc032fee6cb944a391a4bc",
+      "bundle_root_sha256": "e59c2aac8363ee8f1b3233a32d3ad4a7d71d88244c9351b180f1e1e9e6e66921",
       "tags": [
         "daily",
         "full",
