@@ -11163,6 +11163,44 @@
         "full",
         "theme_migration"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "leader1": "Nuclear_Uranium",
+      "leader1_share": 0.0793483203080274,
+      "leader2": "Semis",
+      "leader2_share": 0.0672347183244227,
+      "leader3": "Genomics_Bio",
+      "leader3_share": 0.053969494034782,
+      "ch2_1": "Rates",
+      "ch2_1_share": 0.0713206938129204,
+      "ch2_2": "Metals",
+      "ch2_2_share": 0.0684535826362381,
+      "ch2_3": "MegaCap_AI",
+      "ch2_3_share": 0.0600048051301199,
+      "ch3_1": "Rates",
+      "ch3_1_share": 0.188461620071332,
+      "ch3_2": "MegaCap_AI",
+      "ch3_2_share": 0.0720158584275428,
+      "ch3_3": "Credit",
+      "ch3_3_share": 0.0668707449867387,
+      "s1": 0.5421785967323464,
+      "theta_v1": 0.0308520965247797,
+      "v_fr": 179.13341471061358,
+      "single_axis_score": 0.7483483483483484,
+      "watchlist": "Tomorrow watchlist: Sector_Utilities, MegaCap_AI, Sector_Energy, Sector_Health, Sector_RealEstate + v2_top1=Rates",
+      "hedge_note": "Hedge note: normal correlation stability.",
+      "regime": "theme_migration",
+      "vfr_pct": 0.5323308270676692,
+      "theta_pct": 0.6932330827067669,
+      "s1_pct": 0.8993993993993994,
+      "score_pct": 0.9054054054054054,
+      "bundle_root_sha256": "58a28cbddc10c74c4b2cb49a56dd0200f47d5808169837ee15de4d650a4d3e4f",
+      "tags": [
+        "daily",
+        "full",
+        "theme_migration"
+      ]
     }
   ]
 }
